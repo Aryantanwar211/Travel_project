@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destinations — Tripzy</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- Top Announcement & Contact Bar -->
+  <div class="bg-navy py-3 border-bottom border-white border-opacity-10 small text-light">
+    <div class="container-fluid px-5 lg:px-10">
+      <div class="d-flex align-items-center justify-content-between flex-wrap gap-2">
+        <div class="d-flex align-items-center flex-wrap gap-5 md:gap-7">
+          <a href="mailto:info@tripzy.com" class="text-white-50 text-decoration-none">
+            <i class="fa-regular fa-envelope me-2 text-teal"></i> info@tripzy.com
+          </a>
+          <a href="tel:+911234567890" class="text-white-50 text-decoration-none">
+            <i class="fa-solid fa-phone me-2 text-teal"></i> +91 12345 67890
+          </a>
+          <span class="text-white-50">
+            <i class="fa-solid fa-location-dot me-2 text-teal"></i> Dwarka Sector 14, Delhi, India
+          </span>
+        </div>
+        <div class="d-flex align-items-center gap-2">
+                    <a href="#" aria-label="Facebook" class="md:d-inline-flex d-none hover-lift align-items-center justify-content-center text-white text-decoration-none rounded-circle bg-white bg-opacity-10" style="width: 28px; height: 28px; font-size: 11px;">
+                        <i class=" fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#" aria-label="Instagram" class="md:d-inline-flex d-none  hover-lift align-items-center justify-content-center text-white text-decoration-none rounded-circle bg-white bg-opacity-10" style="width: 28px; height: 28px; font-size: 11px;">
+                        <i class=" fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#" aria-label="X" class="md:d-inline-flex d-none  align-items-center hover-lift justify-content-center text-white text-decoration-none rounded-circle bg-white bg-opacity-10" style="width: 28px; height: 28px; font-size: 11px;">
+                        <i class=" fa-brands fa-x-twitter"></i>
+                    </a>
+
+                    <a href="#" aria-label="LinkedIn" class="md:d-inline-flex d-none  hover-lift align-items-center justify-content-center text-white text-decoration-none rounded-circle bg-white bg-opacity-10" style="width: 28px; height: 28px; font-size: 11px;">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Primary Navigation & Mobile Drawer -->
+  <nav class="navbar md:navbar-expand bg-white sticky-top shadow-sm py-4">
+    <div class="container-fluid px-5 lg:px-10">
+      <a class="navbar-brand" href="index.html">
+        <img src="img/logo.png" alt="Tripzy" style="height: 60px;">
+      </a>
+
+      <button class="btn-icon bg-navy navbar-toggler border-0" type="button"
+        data-bs-toggle="drawer" data-bs-target="#navbarDrawer" aria-controls="navbarDrawer">
+        <span class="navbar-toggler-icon" aria-hidden="true"></span>
+      </button>
+
+      <dialog class="drawer drawer-end" tabindex="-1" id="navbarDrawer">
+        <div class="drawer-header">
+          <h5 class="drawer-title fw-bold">
+            <i class="fa-solid fa-paper-plane text-teal me-2"></i>TRIPZY
+          </h5>
+          <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+        </div>
+
+        <div class="drawer-body mb-2 md:mb-0 d-flex flex-column md:flex-row md:align-items-center justify-content-between w-100">
+          <ul class="nav navbar-nav mx-auto md:align-items-center md:gap-2">
+            <li class="nav-item"><a class="nav-link hover-lift fw-medium" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link hover-lift fw-medium" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link active hover-lift fw-medium" href="destinations.html">Destinations</a></li>
+            <li class="nav-item"><a class="nav-link hover-lift fw-medium" href="packages.html">Packages</a></li>
+            <li class="nav-item"><a class="nav-link hover-lift fw-medium" href="blog.html">Blog</a></li>
+            <li class="nav-item"><a class="nav-link hover-lift fw-medium" href="contact.html">Contact</a></li>
+          </ul>
+
+          <div class="mt-5 md:mt-0">
+            <a href="booking.html" class="btn btn-tripzy rounded-pill text-white fw-semibold px-6 py-3 text-decoration-none">
+              Book a Trip <i class="fa-solid fa-arrow-right ms-2"></i>
+            </a>
+          </div>
+        </div>
+      </dialog>
+    </div>
+  </nav>
+
+  <!-- Page Hero Banner -->
+  <header class="page-hero py-12 text-white" style="background: linear-gradient(rgba(13, 37, 56, 0.55), rgba(13, 37, 56, 0.55)), url('img/hero2.png') center/cover no-repeat;">
+    <div class="container px-5 lg:px-10 py-10 text-center">
+      <span class="badge rounded-pill bg-teal text-white fw-semibold px-5 py-2 small mb-5">CURATED GETAWAYS</span>
+      <h1 class="display-4 fw-bold mb-5">Explore Handpicked Destinations</h1>
+      <p class="fs-5 text-white-50 lg:col-7 mx-auto mb-0">
+        From secluded tropical beaches and alpine valley walks to timeless heritage corridors vetted by our local explorers.
+      </p>
+    </div>
+  </header>
+  <!-- Destination Category Filter Strip -->
+  <section class="py-7 bg-white border-bottom border-light-subtle">
+  <div class="container px-5 lg:px-10">
+    <div class="d-flex align-items-center justify-content-between gap-5 overflow-x-auto pb-2">
+      
+      <a href="#" class="text-decoration-none text-center flex-shrink-0 px-5 py-2 rounded-4 bg-light hover-lift" style="min-width: 100px;">
+        <div class="rounded-circle bg-white text-teal d-flex align-items-center justify-content-center mx-auto mb-2 shadow-sm" style="width: 48px; height: 48px;">
+          <i class="fa-solid fa-umbrella-beach fs-5"></i>
+        </div>
+        <span class="small fw-bold text-navy d-block">Beaches</span>
+      </a>
+
+      <a href="#" class="text-decoration-none text-center flex-shrink-0 px-5 py-2 rounded-4 bg-light hover-lift" style="min-width: 100px;">
+        <div class="rounded-circle bg-white text-tripzy d-flex align-items-center justify-content-center mx-auto mb-2 shadow-sm" style="width: 48px; height: 48px;">
+          <i class="fa-solid fa-mountain-sun fs-5"></i>
+        </div>
+        <span class="small fw-bold text-navy d-block">Mountains</span>
+      </a>
+
+      <a href="#" class="text-decoration-none text-center flex-shrink-0 px-5 py-2 rounded-4 bg-light hover-lift" style="min-width: 100px;">
+        <div class="rounded-circle bg-white text-teal d-flex align-items-center justify-content-center mx-auto mb-2 shadow-sm" style="width: 48px; height: 48px;">
+          <i class="fa-solid fa-monument fs-5"></i>
+        </div>
+        <span class="small fw-bold text-navy d-block">Heritage</span>
+      </a>
+
+      <a href="#" class="text-decoration-none text-center flex-shrink-0 px-5 py-2 rounded-4 bg-light hover-lift" style="min-width: 100px;">
+        <div class="rounded-circle bg-white text-tripzy d-flex align-items-center justify-content-center mx-auto mb-2 shadow-sm" style="width: 48px; height: 48px;">
+          <i class="fa-solid fa-tree fs-5"></i>
+        </div>
+        <span class="small fw-bold text-navy d-block">Nature</span>
+      </a>
+
+      <a href="#" class="text-decoration-none text-center flex-shrink-0 px-5 py-2 rounded-4 bg-light hover-lift" style="min-width: 100px;">
+        <div class="rounded-circle bg-white text-teal d-flex align-items-center justify-content-center mx-auto mb-2 shadow-sm" style="width: 48px; height: 48px;">
+          <i class="fa-solid fa-water fs-5"></i>
+        </div>
+        <span class="small fw-bold text-navy d-block">Lakes</span>
+      </a>
+
+      <a href="#" class="text-decoration-none text-center flex-shrink-0 px-5 py-2 rounded-4 bg-light hover-lift" style="min-width: 100px;">
+        <div class="rounded-circle bg-white text-tripzy d-flex align-items-center justify-content-center mx-auto mb-2 shadow-sm" style="width: 48px; height: 48px;">
+          <i class="fa-solid fa-person-hiking fs-5"></i>
+        </div>
+        <span class="small fw-bold text-navy d-block">Treks</span>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+  <!-- Trending Destinations Carousel -->
+  <section class="py-12" style="background-color: #f7fafc;">
+  <div class="container px-5 lg:px-10 py-7">
+
+    <div id="carouselPeek" class="carousel slide" data-bs-ends="stop" style="--bs-carousel-items-peek: 3rem; --bs-carousel-items-gap: 1.25rem;">
+      
+      <div class="d-flex justify-content-between align-items-end mb-7">
+        <div>
+          <span class="d-inline-flex align-items-center gap-2 px-3 py-1 rounded-pill small fw-semibold text-teal mb-2" style="background: rgba(0, 168, 150, 0.1);">
+            <i class="fa-solid fa-fire text-tripzy"></i> TRENDING GETAWAYS
+          </span>
+          <h2 class="display-6 fw-bold mb-1 text-navy">Peek Next Destinations</h2>
+          <p class="text-secondary small mb-0">Swipe through handpicked spots travelers are booking this week.</p>
+        </div>
+
+        <div class="d-flex gap-2">
+          <button class="btn-icon btn-sm border-0 rounded-circle bg-white shadow-sm p-2 carousel-btn-circle hover-lift" type="button" data-bs-target="#carouselPeek" data-bs-slide="prev" style="--bs-carousel-control-icon-width: 1rem;">
+            <span class="carousel-icon-prev bg-navy text-dark" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="btn-icon btn-sm border-0 rounded-circle bg-white shadow-sm p-2 carousel-btn-circle hover-lift" type="button" data-bs-target="#carouselPeek" data-bs-slide="next" style="--bs-carousel-control-icon-width: 1rem;">
+            <span class="carousel-icon-next bg-navy text-dark" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="carousel-inner">
+        
+        <div class="carousel-item active">
+          <div class="position-relative overflow-hidden rounded-5 shadow-sm hover-lift" style="height: 380px;">
+            <img src="img/southgoa.png" class="d-block w-100 h-100 object-fit-cover" alt="South Goa">
+            <div class="position-absolute top-0 start-0 w-100 h-100 card-scrim"></div>
+            <div class="position-absolute bottom-0 start-0 end-0 p-7 text-white d-flex justify-content-between align-items-end">
+              <div>
+                <span class="badge rounded-pill bg-teal text-white mb-2 fw-semibold px-3 py-1">4D / 3N</span>
+                <h4 class="fw-bold mb-1">South Goa Beach Bliss</h4>
+                <p class="small text-white-50 mb-0"><i class="fa-solid fa-location-dot text-teal me-1"></i> India · From ₹14,999</p>
+              </div>
+              <a href="destinations.html" class="btn btn-sm btn-tripzy rounded-pill text-white fw-semibold px-5 py-2 text-decoration-none d-none sm:d-inline-flex align-items-center gap-1">
+                View <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="position-relative overflow-hidden rounded-5 shadow-sm hover-lift" style="height: 380px;">
+            <img src="img/hero2.png" class="d-block w-100 h-100 object-fit-cover" alt="Havelock Island">
+            <div class="position-absolute top-0 start-0 w-100 h-100 card-scrim"></div>
+            <div class="position-absolute bottom-0 start-0 end-0 p-7 text-white d-flex justify-content-between align-items-end">
+              <div>
+                <span class="badge rounded-pill bg-teal text-white mb-2 fw-semibold px-3 py-1">6D / 5N</span>
+                <h4 class="fw-bold mb-1">Havelock Coral Islands</h4>
+                <p class="small text-white-50 mb-0"><i class="fa-solid fa-location-dot text-teal me-1"></i> Andaman · From ₹32,499</p>
+              </div>
+              <a href="destinations.html" class="btn btn-sm btn-tripzy rounded-pill text-white fw-semibold px-5 py-2 text-decoration-none d-none sm:d-inline-flex align-items-center gap-1">
+                View <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="position-relative overflow-hidden rounded-5 shadow-sm hover-lift" style="height: 380px;">
+            <img src="img/hero3.png" class="d-block w-100 h-100 object-fit-cover" alt="Manali">
+            <div class="position-absolute top-0 start-0 w-100 h-100 card-scrim"></div>
+            <div class="position-absolute bottom-0 start-0 end-0 p-7 text-white d-flex justify-content-between align-items-end">
+              <div>
+                <span class="badge rounded-pill bg-teal text-white mb-2 fw-semibold px-3 py-1">5D / 4N</span>
+                <h4 class="fw-bold mb-1">Solang Valley & Rohtang Pass</h4>
+                <p class="small text-white-50 mb-0"><i class="fa-solid fa-location-dot text-teal me-1"></i> Himachal · From ₹19,500</p>
+              </div>
+              <a href="destinations.html" class="btn btn-sm btn-tripzy rounded-pill text-white fw-semibold px-5 py-2 text-decoration-none d-none sm:d-inline-flex align-items-center gap-1">
+                View <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="position-relative overflow-hidden rounded-5 shadow-sm hover-lift" style="height: 380px;">
+            <img src="img/Varkala Cliff Escapes.png" class="d-block w-100 h-100 object-fit-cover" alt="Varkala">
+            <div class="position-absolute top-0 start-0 w-100 h-100 card-scrim"></div>
+            <div class="position-absolute bottom-0 start-0 end-0 p-7 text-white d-flex justify-content-between align-items-end">
+              <div>
+                <span class="badge rounded-pill bg-teal text-white mb-2 fw-semibold px-3 py-1">4D / 3N</span>
+                <h4 class="fw-bold mb-1">Varkala Cliff Escapes</h4>
+                <p class="small text-white-50 mb-0"><i class="fa-solid fa-location-dot text-teal me-1"></i> Kerala · From ₹18,200</p>
+              </div>
+              <a href="destinations.html" class="btn btn-sm btn-tripzy rounded-pill text-white fw-semibold px-5 py-2 text-decoration-none d-none sm:d-inline-flex align-items-center gap-1">
+                View <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="position-relative overflow-hidden rounded-5 shadow-sm hover-lift" style="height: 380px;">
+            <img src="img/Udaipur Royal Lakes.png" class="d-block w-100 h-100 object-fit-cover" alt="Udaipur">
+            <div class="position-absolute top-0 start-0 w-100 h-100 card-scrim"></div>
+            <div class="position-absolute bottom-0 start-0 end-0 p-7 text-white d-flex justify-content-between align-items-end">
+              <div>
+                <span class="badge rounded-pill bg-teal text-white mb-2 fw-semibold px-3 py-1">3D / 2N</span>
+                <h4 class="fw-bold mb-1">Udaipur Royal Lakes</h4>
+                <p class="small text-white-50 mb-0"><i class="fa-solid fa-location-dot text-teal me-1"></i> Rajasthan · From ₹16,800</p>
+              </div>
+              <a href="destinations.html" class="btn btn-sm btn-tripzy rounded-pill text-white fw-semibold px-5 py-2 text-decoration-none d-none sm:d-inline-flex align-items-center gap-1">
+                View <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+  <!-- Custom Route Request Banner -->
+<section class="py-12 bg-white">
+  <div class="container px-5 lg:px-10">
+    <div class="p-7 md:p-12 rounded-5 bg-navy text-white position-relative overflow-hidden">
+      <div class="row align-items-center position-relative z-1">
+        <div class="lg:col-7">
+          <span class="badge rounded-pill bg-white text-teal fw-semibold px-5 py-2 small mb-5">CUSTOM CURATION</span>
+          <h3 class="display-6 fw-bold mb-2">Can't find your destination?</h3>
+          <p class="text-white-50 mb-0">Tell us your budget, pace, and dream spot. Our on-ground specialists will draft a personalized route within 24 hours.</p>
+        </div>
+        <div class="lg:col-5 mt-7 lg:mt-0 lg:text-end">
+          <a href="contact.html" class="btn btn-tripzy rounded-pill px-7 py-4 text-white fw-semibold hover-lift text-decoration-none">
+            Request Custom Route <i class="fa-solid fa-compass ms-2"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+  <!-- Seasonal Travel Guide -->
+<section class="py-12" style="background-color: #f7fafc;">
+  <div class="container px-5 lg:px-10">
+    <div class="text-center mb-10">
+      <span class="badge rounded-pill bg-teal text-white small fw-semibold px-5 py-2 mb-2">WHEN TO GO</span>
+      <h2 class="display-6 fw-bold text-navy mb-1">Seasonal Travel Guide</h2>
+      <p class="text-secondary small mb-0">Plan your getaway according to optimal weather and crowd sizes.</p>
+    </div>
+
+    <div class="row g-7">
+      <div class="col-12 md:col-4">
+        <div class="p-7 bg-white rounded-4 shadow-sm border border-light-subtle h-100">
+          <span class="badge rounded-pill bg-teal bg-opacity-10 text-teal fw-bold mb-5">OCTOBER – MARCH</span>
+          <h5 class="fw-bold text-navy mb-2">Coastal & Backwaters</h5>
+          <p class="small text-secondary mb-5">Clear skies and calm seas in South Goa, Varkala, and the Andaman Islands.</p>
+          <small class="text-tripzy fw-semibold"><i class="fa-solid fa-sun me-1"></i> Best for beach stays & scuba</small>
+        </div>
+      </div>
+
+      <div class="col-12 md:col-4">
+        <div class="p-7 bg-white rounded-4 shadow-sm border border-light-subtle h-100">
+          <span class="badge rounded-pill bg-tripzy bg-opacity-10 text-tripzy fw-bold mb-5">APRIL – JULY</span>
+          <h5 class="fw-bold text-navy mb-2">Alpine & High Glaciers</h5>
+          <p class="small text-secondary mb-5">Cool mountain air, blooming valleys in the Swiss Alps, and Solang trails.</p>
+          <small class="text-teal fw-semibold"><i class="fa-solid fa-snowflake me-1"></i> Best for rail tours & trekking</small>
+        </div>
+      </div>
+
+      <div class="col-12 md:col-4">
+        <div class="p-7 bg-white rounded-4 shadow-sm border border-light-subtle h-100">
+          <span class="badge rounded-pill bg-navy bg-opacity-10 text-navy fw-bold mb-5">AUGUST – NOVEMBER</span>
+          <h5 class="fw-bold text-navy mb-2">Heritage Forts & Lakes</h5>
+          <p class="small text-secondary mb-5">Pleasant weather and cultural festivals across Udaipur palaces and Amalfi coast.</p>
+          <small class="text-navy fw-semibold"><i class="fa-solid fa-camera me-1"></i> Best for architecture & local dining</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Floating Call-to-Action Banner -->
+  <div class="tripzy-banner-wrapper">
+    <div class="container px-5 lg:px-10">
+      <div class="rounded-5 p-7 md:p-12 text-white shadow-lg overflow-hidden position-relative bg-teal">
+        <div class="position-absolute end-0 top-50 translate-middle-y rounded-circle bg-white opacity-10 d-none md:d-block" style="width: 320px; height: 320px; margin-right: -60px; pointer-events: none;"></div>
+        
+        <div class="row align-items-center position-relative">
+          <div class="col-12 lg:col-8">
+            <span class="badge rounded-pill bg-white text-teal fw-semibold px-5 py-2 small mb-5 shadow-sm">
+              <i class="fa-solid fa-wand-magic-sparkles me-1 text-tripzy"></i> CUSTOM EXPERIENCES
+            </span>
+            <h3 class="fw-bold mb-2 display-6 fs-2">Have a dream destination in mind?</h3>
+            <p class="text-white-50 mb-0">Our local specialists can build a tailor-made itinerary specifically around your travel dates.</p>
+          </div>
+          <div class="col-12 lg:col-4 mt-7 lg:mt-0 lg:text-end">
+            <a href="booking.html" class="btn btn-navy rounded-pill px-7 py-4 fw-semibold shadow-sm text-decoration-none">
+              Plan Custom Trip <i class="fa-solid fa-arrow-right ms-2 text-tripzy"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Site Footer -->
+  <footer class="bg-navy text-white pb-7 tripzy-footer-adjust">
+    <div class="container px-5 lg:px-10">
+      <div class="row g-7 pb-10 border-bottom border-white border-opacity-10">
+        
+        <div class="col-12 lg:col-4 lg:pe-7">
+          <a class="navbar-brand d-inline-flex align-items-center mb-5 text-decoration-none" href="index.html">
+            <span class="fs-2 fw-bolder tracking-wide text-white" style="letter-spacing: 2px;">
+              TRIPZY<span class="text-tripzy">.</span>
+            </span>
+          </a>
+          <p class="text-white-50 small mb-7" style="line-height: 1.8;">
+            Handcrafted slow travel, cliffside stays, and verified local guidance. Transforming ordinary vacations into unforgettable memories.
+          </p>
+
+          <div class="d-flex align-items-center gap-2">
+            <a href="#" aria-label="LinkedIn" class="social-glass-btn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Facebook" class="social-glass-btn"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="X" class="social-glass-btn"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="Instagram" class="social-glass-btn"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <div class="col-6 md:col-3 lg:col-2">
+          <h6 class="fw-bold text-white mb-5 text-uppercase small" style="letter-spacing: 1.5px;">Destinations</h6>
+          <ul class="list-unstyled d-flex flex-column gap-2 small">
+            <li><a href="destinations.html" class="text-white-50 text-decoration-none footer-link">South Goa</a></li>
+            <li><a href="destinations.html" class="text-white-50 text-decoration-none footer-link">Havelock Island</a></li>
+            <li><a href="destinations.html" class="text-white-50 text-decoration-none footer-link">Swiss Alps</a></li>
+            <li><a href="destinations.html" class="text-white-50 text-decoration-none footer-link">Amalfi Coast</a></li>
+            <li><a href="destinations.html" class="text-white-50 text-decoration-none footer-link">Varkala Cliffs</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 md:col-3 lg:col-2">
+          <h6 class="fw-bold text-white mb-5 text-uppercase small" style="letter-spacing: 1.5px;">Company</h6>
+          <ul class="list-unstyled d-flex flex-column gap-2 small">
+            <li><a href="about.html" class="text-white-50 text-decoration-none footer-link">Our Story</a></li>
+            <li><a href="packages.html" class="text-white-50 text-decoration-none footer-link">All Packages</a></li>
+            <li><a href="blog.html" class="text-white-50 text-decoration-none footer-link">Travel Logs</a></li>
+            <li><a href="contact.html" class="text-white-50 text-decoration-none footer-link">Contact</a></li>
+            <li><a href="#" class="text-white-50 text-decoration-none footer-link">Careers</a></li>
+          </ul>
+        </div>
+
+        <div class="col-12 md:col-6 lg:col-4">
+          <h6 class="fw-bold text-white mb-5 text-uppercase small" style="letter-spacing: 1.5px;">Get In Touch</h6>
+          <div class="p-5 rounded-4 border border-white border-opacity-10">
+            <div class="d-flex align-items-center gap-5 mb-5">
+              <div class="rounded-circle bg-white bg-opacity-10 d-flex align-items-center justify-content-center text-teal flex-shrink-0" style="width: 40px; height: 40px;">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div>
+                <small class="text-white-50 d-block">Call Concierge</small>
+                <a href="tel:+911234567890" class="text-white fw-semibold text-decoration-none small">+91 12345 67890</a>
+              </div>
+            </div>
+
+            <div class="d-flex align-items-center gap-5">
+              <div class="rounded-circle bg-white bg-opacity-10 d-flex align-items-center justify-content-center text-teal flex-shrink-0" style="width: 40px; height: 40px;">
+                <i class="fa-regular fa-envelope"></i>
+              </div>
+              <div>
+                <small class="text-white-50 d-block">Official Inquiries</small>
+                <a href="mailto:info@tripzy.com" class="text-white fw-semibold text-decoration-none small">info@tripzy.com</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="d-flex flex-column md:flex-row justify-content-between align-items-center pt-7 small text-white-50 gap-5">
+        <p class="mb-0">© 2026 Tripzy Travel Co. All rights reserved.</p>
+        <div class="d-flex align-items-center gap-5">
+          <a href="#" class="text-white-50 text-decoration-none footer-link">Privacy Policy</a>
+          <span>•</span>
+          <a href="#" class="text-white-50 text-decoration-none footer-link">Terms of Service</a>
+          <span>•</span>
+          <span class="text-white-50">Crafted for curious travelers</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

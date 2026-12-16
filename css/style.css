@@ -1,0 +1,403 @@
+/* ==========================================================================
+   Tripzy Travel — Main Stylesheet
+   Bootstrap 6.0.0-alpha.2 Custom Theme, Components & Layout Overrides
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. Base & Color Scheme
+   Enforce light color scheme so Bootstrap 6 light-dark() tokens stay legible
+   -------------------------------------------------------------------------- */
+:root {
+  color-scheme: light;
+}
+
+body {
+  background: #ffffff;
+  color: #172b4d;
+}
+
+/* --------------------------------------------------------------------------
+   2. Brand Palette & Button Variants
+   -------------------------------------------------------------------------- */
+.text-teal {
+  color: #00a896 !important;
+}
+
+.text-tripzy {
+  color: #ff7b54 !important;
+}
+
+.text-navy {
+  color: #0d2538 !important;
+}
+
+.text-secondary {
+  color: #566D7E !important;
+}
+
+.bg-teal {
+  background-color: #00a896;
+}
+
+.bg-tripzy {
+  background-color: #ff7b54 !important;
+}
+
+.bg-navy {
+  background-color: #0d2538 !important;
+}
+
+.btn-tripzy,
+.theme-primary {
+  background-color: #ff7b54 !important;
+  border-color: #ff7b54 !important;
+}
+
+.btn-tripzy:hover,
+.theme-primary:hover {
+  background-color: #00a896 !important;
+  border-color: #00a896 !important;
+  color: #ffffff !important;
+}
+
+.btn-navy {
+  background-color: #0d2538 !important;
+  border-color: #0d2538 !important;
+  color: #ffffff !important;
+}
+
+.btn-navy:hover {
+  background-color: #00a896 !important;
+  border-color: #00a896 !important;
+  color: #ffffff !important;
+}
+
+/* --------------------------------------------------------------------------
+   3. Top Bar, Navigation & Mobile Drawer
+   -------------------------------------------------------------------------- */
+.social-top-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 11px;
+}
+
+.social-top-btn:hover {
+  background: #00a896;
+  color: #ffffff;
+}
+
+.navbar .nav-link {
+  color: #172b4d !important;
+  padding: 8px 16px !important;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: #00a896 !important;
+}
+
+.navbar-toggler.bg-navy {
+  color: #ffffff !important;
+}
+
+.navbar .btn-tripzy,
+.navbar .theme-primary {
+  color: #ffffff !important;
+}
+
+/* Force light ink inside Bootstrap 6 top-layer drawer & interactive menus */
+.drawer,
+.drawer-title,
+.menu,
+.menu-item,
+.combobox-toggle,
+.form-control {
+  color: #172b4d;
+}
+
+/* --------------------------------------------------------------------------
+   4. Hero Carousel & Inner Page Banners
+   -------------------------------------------------------------------------- */
+.hero-slide-1,
+.hero-slide-2,
+.hero-slide-3 {
+  min-height: 600px;
+  padding-bottom: 6.5rem !important;
+}
+
+.hero-slide-1 {
+  background: linear-gradient(rgba(13, 37, 56, 0.58), rgba(13, 37, 56, 0.58)), url("../img/hero1.png") center / cover no-repeat;
+}
+
+.hero-slide-2 {
+  background: linear-gradient(rgba(13, 37, 56, 0.58), rgba(13, 37, 56, 0.58)), url("../img/hero2.png") center / cover no-repeat;
+}
+
+.hero-slide-3 {
+  background: linear-gradient(rgba(13, 37, 56, 0.58), rgba(13, 37, 56, 0.58)), url("../img/hero3.png") center / cover no-repeat;
+}
+
+.page-hero {
+  min-height: 360px;
+  display: flex;
+  align-items: center;
+}
+
+/* Position hero prev/next controls cleanly above the overlapping search bar */
+.hero-carousel-controls {
+  position: absolute;
+  left: 50%;
+  bottom: 4.25rem;
+  transform: translateX(-50%);
+  z-index: 25;
+}
+
+.hero-badge {
+  background: rgba(0, 168, 150, 0.25);
+  letter-spacing: 1px;
+}
+
+.carousel-btn-circle {
+  width: 38px;
+  height: 38px;
+}
+
+.carousel-btn-circle:hover {
+  background-color: #00a896 !important;
+}
+
+/* --------------------------------------------------------------------------
+   5. Floating Search Filter Bar
+   -------------------------------------------------------------------------- */
+.filter-bar-card {
+  box-shadow: 0 18px 40px -10px rgba(13, 37, 56, 0.18) !important;
+}
+
+.filter-bar-card:hover {
+  box-shadow: 0 22px 50px -10px rgba(13, 37, 56, 0.22) !important;
+}
+
+.search-input-box:hover,
+.search-input-box:focus-within {
+  background-color: #f7fafc;
+}
+
+.search-input-box input::placeholder {
+  color: #8c9ba5;
+  font-weight: 400;
+  font-size: 0.9rem;
+}
+
+/* --------------------------------------------------------------------------
+   6. Carousels, Cards & Micro-interactions
+   -------------------------------------------------------------------------- */
+#carouselMultiple {
+  --bs-carousel-items: 1;
+  --bs-carousel-items-gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  #carouselMultiple {
+    --bs-carousel-items: 2;
+  }
+}
+
+@media (min-width: 992px) {
+  #carouselMultiple {
+    --bs-carousel-items: 3;
+    --bs-carousel-items-gap: 1.25rem;
+  }
+}
+
+.recent-trip-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.recent-trip-img {
+  width: 100%;
+  height: 220px;
+}
+
+@media (min-width: 576px) {
+  .recent-trip-card {
+    flex-direction: row;
+  }
+
+  .recent-trip-img {
+    width: 200px;
+    min-width: 200px;
+    height: 100%;
+    min-height: 200px;
+  }
+}
+
+.hover-lift {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-4px);
+}
+
+/* Dark bottom gradient scrim for text-over-photo destination/package cards */
+.card-scrim {
+  background: linear-gradient(to top, rgba(13, 37, 56, 0.85) 0%, rgba(13, 37, 56, 0.25) 55%, rgba(13, 37, 56, 0.05) 100%);
+  pointer-events: none;
+}
+
+/* --------------------------------------------------------------------------
+   7. CTA Overlap Banner & Site Footer
+   -------------------------------------------------------------------------- */
+.tripzy-banner-wrapper {
+  position: relative;
+  z-index: 2;
+  margin-top: 2.5rem;
+  margin-bottom: -4.5rem;
+}
+
+.tripzy-footer-adjust {
+  padding-top: 7.5rem !important;
+}
+
+.social-circle-btn {
+  width: 36px;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.social-circle-btn:hover {
+  background-color: #00a896;
+  color: #ffffff;
+}
+
+.social-glass-btn {
+  width: 38px;
+  height: 38px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+  text-decoration: none;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.social-glass-btn:hover {
+  background-color: #00a896;
+  color: #ffffff;
+  transform: translateY(-3px);
+}
+
+.footer-link:hover {
+  color: #00a896 !important;
+}
+
+/* --------------------------------------------------------------------------
+   8. Bootstrap 5 Compatibility Helpers for Bootstrap 6 Alpha
+   -------------------------------------------------------------------------- */
+.text-white { color: #ffffff !important; }
+.text-white-50 { color: rgba(255, 255, 255, 0.72) !important; }
+.text-light { color: #f8f9fa !important; }
+.text-dark { color: #172b4d !important; }
+.text-muted { color: #6c757d !important; }
+.text-success { color: #198754 !important; }
+.text-warning { color: #ffc107 !important; }
+
+.bg-light { background-color: #f8f9fa !important; }
+.bg-white.bg-opacity-10 { background-color: rgba(255, 255, 255, 0.1) !important; }
+.bg-teal.bg-opacity-10 { background-color: rgba(0, 168, 150, 0.1) !important; }
+.bg-tripzy.bg-opacity-10 { background-color: rgba(255, 123, 84, 0.1) !important; }
+.bg-navy.bg-opacity-10 { background-color: rgba(13, 37, 56, 0.1) !important; }
+.bg-secondary.bg-opacity-25 { background-color: rgba(108, 117, 125, 0.25) !important; }
+
+.border-light-subtle { border-color: #e9ecef !important; }
+.border-white.border-opacity-10 { border-color: rgba(255, 255, 255, 0.12) !important; }
+.border-white.border-opacity-25 { border-color: rgba(255, 255, 255, 0.25) !important; }
+.opacity-10 { opacity: 0.1 !important; }
+
+.btn-light {
+  background-color: #f8f9fa !important;
+  border-color: #f8f9fa !important;
+  color: #172b4d !important;
+}
+
+.btn-outline-light {
+  border: 1px solid rgba(255, 255, 255, 0.85) !important;
+  color: #ffffff !important;
+  background: transparent !important;
+}
+
+.btn-outline-light:hover {
+  background-color: #ffffff !important;
+  color: #0d2538 !important;
+}
+
+.btn-outline-dark {
+  border: 1px solid #0d2538 !important;
+  color: #0d2538 !important;
+  background: transparent !important;
+}
+
+.btn-outline-dark:hover {
+  background-color: #0d2538 !important;
+  color: #ffffff !important;
+}
+
+.display-3 { font-size: clamp(2.25rem, 4.5vw, 4rem); line-height: 1.15; }
+.display-4 { font-size: clamp(2rem, 3.8vw, 3.25rem); line-height: 1.15; }
+.display-5 { font-size: clamp(1.75rem, 3vw, 2.75rem); line-height: 1.2; }
+.display-6 { font-size: clamp(1.5rem, 2.5vw, 2.25rem); line-height: 1.2; }
+.fs-2 { font-size: 1.75rem !important; }
+.fs-4 { font-size: 1.35rem !important; }
+.fs-5 { font-size: 1.15rem !important; }
+.fs-6 { font-size: 1rem !important; }
+
+.form-select {
+  display: block;
+  width: 100%;
+  padding: 0.5rem 2.25rem 0.5rem 0.75rem;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #172b4d;
+  background-color: #ffffff;
+  border: 1px solid #dee2e6;
+  border-radius: 0.375rem;
+}
+
+.form-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.form-check-input {
+  flex-shrink: 0;
+  width: 1.1em;
+  height: 1.1em;
+  margin-top: 0.2em;
+  accent-color: #00a896;
+}
+
+.form-check-label {
+  cursor: pointer;
+}
+
+@media (min-width: 576px) {
+  .sm\:w-auto { width: auto !important; }
+}

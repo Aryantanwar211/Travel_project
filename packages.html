@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Tour Packages — Tripzy</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- Top Announcement & Contact Bar -->
+  <div class="bg-navy py-3 border-bottom border-white border-opacity-10 small text-light">
+    <div class="container-fluid px-5 lg:px-10">
+      <div class="d-flex align-items-center justify-content-between flex-wrap gap-2">
+        <div class="d-flex align-items-center flex-wrap gap-5 md:gap-7">
+          <a href="mailto:info@tripzy.com" class="text-white-50 text-decoration-none">
+            <i class="fa-regular fa-envelope me-2 text-teal"></i> info@tripzy.com
+          </a>
+          <a href="tel:+911234567890" class="text-white-50 text-decoration-none">
+            <i class="fa-solid fa-phone me-2 text-teal"></i> +91 12345 67890
+          </a>
+          <span class="text-white-50">
+            <i class="fa-solid fa-location-dot me-2 text-teal"></i> Dwarka Sector 14, Delhi, India
+          </span>
+        </div>
+        <div class="d-flex align-items-center gap-2">
+                    <a href="#" aria-label="Facebook" class="md:d-inline-flex d-none hover-lift align-items-center justify-content-center text-white text-decoration-none rounded-circle bg-white bg-opacity-10" style="width: 28px; height: 28px; font-size: 11px;">
+                        <i class=" fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#" aria-label="Instagram" class="md:d-inline-flex d-none  hover-lift align-items-center justify-content-center text-white text-decoration-none rounded-circle bg-white bg-opacity-10" style="width: 28px; height: 28px; font-size: 11px;">
+                        <i class=" fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#" aria-label="X" class="md:d-inline-flex d-none  align-items-center hover-lift justify-content-center text-white text-decoration-none rounded-circle bg-white bg-opacity-10" style="width: 28px; height: 28px; font-size: 11px;">
+                        <i class=" fa-brands fa-x-twitter"></i>
+                    </a>
+
+                    <a href="#" aria-label="LinkedIn" class="md:d-inline-flex d-none  hover-lift align-items-center justify-content-center text-white text-decoration-none rounded-circle bg-white bg-opacity-10" style="width: 28px; height: 28px; font-size: 11px;">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Primary Navigation & Mobile Drawer -->
+  <nav class="navbar md:navbar-expand bg-white sticky-top shadow-sm py-4">
+    <div class="container-fluid px-5 lg:px-10">
+      <a class="navbar-brand" href="index.html">
+        <img src="img/logo.png" alt="Tripzy" style="height: 60px;">
+      </a>
+
+      <button class="btn-icon bg-navy navbar-toggler border-0" type="button"
+        data-bs-toggle="drawer" data-bs-target="#navbarDrawer" aria-controls="navbarDrawer">
+        <span class="navbar-toggler-icon" aria-hidden="true"></span>
+      </button>
+
+      <dialog class="drawer drawer-end" tabindex="-1" id="navbarDrawer">
+        <div class="drawer-header">
+          <h5 class="drawer-title fw-bold">
+            <i class="fa-solid fa-paper-plane text-teal me-2"></i>TRIPZY
+          </h5>
+          <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+        </div>
+
+        <div class="drawer-body mb-2 md:mb-0 d-flex flex-column md:flex-row md:align-items-center justify-content-between w-100">
+          <ul class="nav navbar-nav mx-auto md:align-items-center md:gap-2">
+            <li class="nav-item"><a class="nav-link hover-lift fw-medium" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link hover-lift fw-medium" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link hover-lift fw-medium" href="destinations.html">Destinations</a></li>
+            <li class="nav-item"><a class="nav-link active hover-lift fw-medium" href="packages.html">Packages</a></li>
+            <li class="nav-item"><a class="nav-link hover-lift fw-medium" href="blog.html">Blog</a></li>
+            <li class="nav-item"><a class="nav-link hover-lift fw-medium" href="contact.html">Contact</a></li>
+          </ul>
+
+          <div class="mt-5 md:mt-0">
+            <a href="booking.html" class="btn btn-tripzy rounded-pill text-white fw-semibold px-6 py-3 text-decoration-none">
+              Book a Trip <i class="fa-solid fa-arrow-right ms-2"></i>
+            </a>
+          </div>
+        </div>
+      </dialog>
+    </div>
+  </nav>
+
+  <!-- Page Hero Banner -->
+  <header class="page-hero py-12 text-white" style="background: linear-gradient(rgba(13, 37, 56, 0.55), rgba(13, 37, 56, 0.55)), url('img/hero1.png') center/cover no-repeat;">
+    <div class="container px-5 lg:px-10 py-10 text-center">
+      <span class="badge rounded-pill bg-teal text-white fw-semibold px-5 py-2 small mb-5">ALL-INCLUSIVE ITINERARIES</span>
+      <h1 class="display-4 fw-bold mb-5">Handcrafted Holiday Packages</h1>
+      <p class="fs-5 text-white-50 lg:col-7 mx-auto mb-0">
+        Boutique stays, private transfers, and verified local naturalists included in every single itinerary. Zero hidden surcharges.
+      </p>
+    </div>
+  </header>
+  <!-- Standard Package Inclusions -->
+  <section class="py-12" style="background-color: #f7fafc;">
+  <div class="container px-5 lg:px-10">
+    <div class="text-center mb-10">
+      <span class="d-inline-flex align-items-center gap-2 px-3 py-1 rounded-pill small fw-semibold text-teal mb-2" style="background: rgba(0, 168, 150, 0.1);">
+        <i class="fa-solid fa-circle-check text-tripzy"></i> ZERO HIDDEN SURCHARGES
+      </span>
+      <h2 class="display-6 fw-bold mb-1 text-navy">What’s Included in Every Trip</h2>
+      <p class="text-secondary small mb-0">We believe in honest travel without unexpected bills at check-out.</p>
+    </div>
+
+    <div class="row g-7">
+      <div class="col-12 md:col-6 lg:col-3">
+        <div class="p-7 bg-white rounded-4 shadow-sm border border-light-subtle h-100">
+          <div class="rounded-circle bg-teal bg-opacity-10 text-teal p-5 d-inline-flex align-items-center justify-content-center mb-5" style="width: 50px; height: 50px;">
+            <i class="fa-solid fa-hotel fs-5"></i>
+          </div>
+          <h5 class="fw-bold text-teal mb-2">Boutique Stays</h5>
+          <p class="text-secondary small mb-0">Handpicked, verified heritage properties and eco-villas with breakfast included daily.</p>
+        </div>
+      </div>
+
+      <div class="col-12 md:col-6 lg:col-3">
+        <div class="p-7 bg-white rounded-4 shadow-sm border border-light-subtle h-100">
+          <div class="rounded-circle bg-tripzy bg-opacity-10 text-tripzy p-5 d-inline-flex align-items-center justify-content-center mb-5" style="width: 50px; height: 50px;">
+            <i class="fa-solid fa-car-side fs-5"></i>
+          </div>
+          <h5 class="fw-bold text-teal mb-2">Private Transfers</h5>
+          <p class="text-secondary small mb-0">Dedicated chauffeured cars for all airport pickups, local sightseeing, and intercity transit.</p>
+        </div>
+      </div>
+
+      <div class="col-12 md:col-6 lg:col-3">
+        <div class="p-7 bg-white rounded-4 shadow-sm border border-light-subtle h-100">
+          <div class="rounded-circle bg-teal bg-opacity-10 text-teal p-5 d-inline-flex align-items-center justify-content-center mb-5" style="width: 50px; height: 50px;">
+            <i class="fa-solid fa-compass fs-5"></i>
+          </div>
+          <h5 class="fw-bold text-teal mb-2">Certified Guides</h5>
+          <p class="text-secondary small mb-0">Local storytellers and certified naturalists leading private trails and cultural walks.</p>
+        </div>
+      </div>
+
+      <div class="col-12 md:col-6 lg:col-3">
+        <div class="p-7 bg-white rounded-4 shadow-sm border border-light-subtle h-100">
+          <div class="rounded-circle bg-navy bg-opacity-10 text-navy p-5 d-inline-flex align-items-center justify-content-center mb-5" style="width: 50px; height: 50px;">
+            <i class="fa-solid fa-headset fs-5"></i>
+          </div>
+          <h5 class="fw-bold text-teal mb-2">24/7 Concierge</h5>
+          <p class="text-secondary small mb-0">A real human trip manager available on WhatsApp from departure till you return home safely.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Curated Tour Packages Carousel -->
+  <section class="py-12 bg-white">
+  <div class="container px-5 lg:px-10">
+
+    <div id="carouselMultiple" class="carousel slide" data-bs-ends="stop">
+      <div class="d-flex justify-content-between align-items-center mb-7">
+        <div>
+          <span class="d-inline-flex align-items-center gap-2 px-3 py-1 rounded-pill small fw-semibold text-teal mb-2" style="background: rgba(0, 168, 150, 0.1);">
+            <i class="fa-solid fa-map-location-dot text-tripzy"></i> FEATURED PACKAGES
+          </span>
+          <h2 class="display-6 fw-bold mb-0 text-navy">Curated Package Getaways</h2>
+        </div>
+
+        <div class="d-flex gap-2">
+          <button class="btn-icon btn-sm border-0 rounded-circle bg-white shadow-sm p-2 carousel-btn-circle hover-lift" type="button" data-bs-target="#carouselMultiple" data-bs-slide="prev" style="--bs-carousel-control-icon-width: 1rem;">
+            <span class="carousel-icon-prev bg-navy text-dark" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="btn-icon btn-sm border-0 rounded-circle bg-white shadow-sm p-2 carousel-btn-circle hover-lift" type="button" data-bs-target="#carouselMultiple" data-bs-slide="next" style="--bs-carousel-control-icon-width: 1rem;">
+            <span class="carousel-icon-next bg-navy text-dark" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="position-relative overflow-hidden rounded-5 shadow-sm hover-lift" style="height: 380px;">
+            <img src="img/southgoa.png" class="d-block w-100 h-100 object-fit-cover rounded-5" alt="South Goa">
+            <div class="position-absolute top-0 start-0 w-100 h-100 card-scrim"></div>
+            <div class="position-absolute top-0 end-0 m-3">
+              <span class="badge rounded-pill bg-white text-dark fw-bold px-5 py-2 shadow-sm">₹14,999</span>
+            </div>
+            <div class="position-absolute bottom-0 start-0 end-0 p-7 text-white">
+              <span class="badge rounded-pill bg-teal text-white mb-2 fw-semibold px-3 py-1">4D / 3N</span>
+              <h5 class="fw-bold mb-1">South Goa Coastal Trail</h5>
+              <p class="small text-white-50 mb-0"><i class="fa-solid fa-location-dot text-teal me-1"></i> India · Heritage Villas & Cruise</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="position-relative overflow-hidden rounded-5 shadow-sm hover-lift" style="height: 380px;">
+            <img src="img/hero3.png" class="d-block w-100 h-100 object-fit-cover rounded-5" alt="Swiss Alps">
+            <div class="position-absolute top-0 start-0 w-100 h-100 card-scrim"></div>
+            <div class="position-absolute top-0 end-0 m-3">
+              <span class="badge rounded-pill bg-white text-dark fw-bold px-5 py-2 shadow-sm">₹64,500</span>
+            </div>
+            <div class="position-absolute bottom-0 start-0 end-0 p-7 text-white">
+              <span class="badge rounded-pill bg-teal text-white mb-2 fw-semibold px-3 py-1">7D / 6N</span>
+              <h5 class="fw-bold mb-1">Swiss Alpine Express</h5>
+              <p class="small text-white-50 mb-0"><i class="fa-solid fa-location-dot text-teal me-1"></i> Switzerland · Scenic Glaciers</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="position-relative overflow-hidden rounded-5 shadow-sm hover-lift" style="height: 380px;">
+            <img src="img/hero2.png" class="d-block w-100 h-100 object-fit-cover rounded-5" alt="Andaman">
+            <div class="position-absolute top-0 start-0 w-100 h-100 card-scrim"></div>
+            <div class="position-absolute top-0 end-0 m-3">
+              <span class="badge rounded-pill bg-white text-dark fw-bold px-5 py-2 shadow-sm">₹32,499</span>
+            </div>
+            <div class="position-absolute bottom-0 start-0 end-0 p-7 text-white">
+              <span class="badge rounded-pill bg-teal text-white mb-2 fw-semibold px-3 py-1">6D / 5N</span>
+              <h5 class="fw-bold mb-1">Havelock Coral Islands</h5>
+              <p class="small text-white-50 mb-0"><i class="fa-solid fa-location-dot text-teal me-1"></i> Andaman · Scuba & Eco Resorts</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="position-relative overflow-hidden rounded-5 shadow-sm hover-lift" style="height: 380px;">
+            <img src="img/hero1.png" class="d-block w-100 h-100 object-fit-cover rounded-5" alt="Amalfi Coast">
+            <div class="position-absolute top-0 start-0 w-100 h-100 card-scrim"></div>
+            <div class="position-absolute top-0 end-0 m-3">
+              <span class="badge rounded-pill bg-white text-dark fw-bold px-5 py-2 shadow-sm">₹52,000</span>
+            </div>
+            <div class="position-absolute bottom-0 start-0 end-0 p-7 text-white">
+              <span class="badge rounded-pill bg-teal text-white mb-2 fw-semibold px-3 py-1">6D / 5N</span>
+              <h5 class="fw-bold mb-1">Amalfi Cliffside Discovery</h5>
+              <p class="small text-white-50 mb-0"><i class="fa-solid fa-location-dot text-teal me-1"></i> Italy · Capri Speedboat</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="position-relative overflow-hidden rounded-5 shadow-sm hover-lift" style="height: 380px;">
+            <img src="img/Varkala Cliff Escapes.png" class="d-block w-100 h-100 object-fit-cover rounded-5" alt="Varkala">
+            <div class="position-absolute top-0 start-0 w-100 h-100 card-scrim"></div>
+            <div class="position-absolute top-0 end-0 m-3">
+              <span class="badge rounded-pill bg-white text-dark fw-bold px-5 py-2 shadow-sm">₹18,200</span>
+            </div>
+            <div class="position-absolute bottom-0 start-0 end-0 p-7 text-white">
+              <span class="badge rounded-pill bg-teal text-white mb-2 fw-semibold px-3 py-1">4D / 3N</span>
+              <h5 class="fw-bold mb-1">Varkala Wellness Escape</h5>
+              <p class="small text-white-50 mb-0"><i class="fa-solid fa-location-dot text-teal me-1"></i> Kerala · Cliffs & Ayurveda</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="position-relative overflow-hidden rounded-5 shadow-sm hover-lift" style="height: 380px;">
+            <img src="img/Udaipur Royal Lakes.png" class="d-block w-100 h-100 object-fit-cover rounded-5" alt="Udaipur">
+            <div class="position-absolute top-0 start-0 w-100 h-100 card-scrim"></div>
+            <div class="position-absolute top-0 end-0 m-3">
+              <span class="badge rounded-pill bg-white text-dark fw-bold px-5 py-2 shadow-sm">₹16,800</span>
+            </div>
+            <div class="position-absolute bottom-0 start-0 end-0 p-7 text-white">
+              <span class="badge rounded-pill bg-teal text-white mb-2 fw-semibold px-3 py-1">3D / 2N</span>
+              <h5 class="fw-bold mb-1">Udaipur Royal Haveli Living</h5>
+              <p class="small text-white-50 mb-0"><i class="fa-solid fa-location-dot text-teal me-1"></i> Rajasthan · Pichola Boat Tour</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="position-relative overflow-hidden rounded-5 shadow-sm hover-lift" style="height: 380px;">
+            <img src="img/usa.png" class="d-block w-100 h-100 object-fit-cover rounded-5" alt="Yosemite">
+            <div class="position-absolute top-0 start-0 w-100 h-100 card-scrim"></div>
+            <div class="position-absolute top-0 end-0 m-3">
+              <span class="badge rounded-pill bg-white text-dark fw-bold px-5 py-2 shadow-sm">₹78,000</span>
+            </div>
+            <div class="position-absolute bottom-0 start-0 end-0 p-7 text-white">
+              <span class="badge rounded-pill bg-teal text-white mb-2 fw-semibold px-3 py-1">8D / 7N</span>
+              <h5 class="fw-bold mb-1">Wild Western Trails</h5>
+              <p class="small text-white-50 mb-0"><i class="fa-solid fa-location-dot text-teal me-1"></i> USA · National Parks Expeditions</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+  <!-- 3-Step Booking Process -->
+<section class="py-12 bg-white">
+  <div class="container px-5 lg:px-10 py-7">
+    <div class="text-center mb-10">
+      <span class="d-inline-flex align-items-center gap-2 px-3 py-1 rounded-pill small fw-semibold text-teal mb-2" style="background: rgba(0, 168, 150, 0.1);">
+        <i class="fa-solid fa-route text-tripzy"></i> EASY 3 STEPS
+      </span>
+      <h2 class="display-6 fw-bold mb-1 text-navy">How Your Journey Begins</h2>
+      <p class="text-secondary small mb-0">From choosing your dream trail to stepping off the flight.</p>
+    </div>
+
+    <div class="row g-7 text-center">
+      <div class="col-12 md:col-4">
+        <div class="p-7 rounded-4 bg-light border border-light-subtle h-100">
+          <div class="badge rounded-circle bg-navy text-white fw-bold mb-5 fs-5" style="width: 44px; height: 44px; line-height: 32px;">1</div>
+          <h5 class="fw-bold text-teal mb-2">Pick an Itinerary</h5>
+          <p class="text-secondary small mb-0">Select from our curated signature packages or customize dates, pace, and stops.</p>
+        </div>
+      </div>
+
+      <div class="col-12 md:col-4">
+        <div class="p-7 rounded-4 bg-light border border-light-subtle h-100">
+          <div class="badge rounded-circle bg-teal text-white fw-bold mb-5 fs-5" style="width: 44px; height: 44px; line-height: 32px;">2</div>
+          <h5 class="fw-bold text-teal mb-2">Reserve With 20%</h5>
+          <p class="text-secondary small mb-0">Secure your boutique hotel rooms and permits with an initial deposit. Free rescheduling included.</p>
+        </div>
+      </div>
+
+      <div class="col-12 md:col-4">
+        <div class="p-7 rounded-4 bg-light border border-light-subtle h-100">
+          <div class="badge rounded-circle bg-tripzy text-white fw-bold mb-5 fs-5" style="width: 44px; height: 44px; line-height: 32px;">3</div>
+          <h5 class="fw-bold text-teal mb-2">Travel Stress-Free</h5>
+          <p class="text-secondary small mb-0">Meet your private driver and local guide at the arrival terminal and enjoy slow travel.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Floating Call-to-Action Banner -->
+  <div class="tripzy-banner-wrapper">
+    <div class="container px-5 lg:px-10">
+      <div class="rounded-5 p-7 md:p-12 text-white shadow-lg overflow-hidden position-relative bg-teal" >
+        <div class="position-absolute end-0 top-50 translate-middle-y rounded-circle bg-white opacity-10 d-none md:d-block" style="width: 320px; height: 320px; margin-right: -60px; pointer-events: none;"></div>
+        
+        <div class="row align-items-center position-relative">
+          <div class="col-12 lg:col-8">
+            <span class="badge rounded-pill bg-white text-teal fw-semibold px-5 py-2 small mb-5 shadow-sm">
+              <i class="fa-solid fa-sliders me-1 text-tripzy"></i> TAILORED FOR YOU
+            </span>
+            <h3 class="fw-bold mb-2 display-6 fs-2">Need a custom departure date or group size?</h3>
+            <p class="text-white-50 mb-0">Talk directly to our route designers to modify stays, add excursions, or arrange corporate escapes.</p>
+          </div>
+          <div class="col-12 lg:col-4 mt-7 lg:mt-0 lg:text-end">
+            <a href="contact.html" class="btn btn-navy rounded-pill px-7 py-4 fw-semibold shadow-sm text-decoration-none">
+              Customize Package <i class="fa-solid fa-arrow-right ms-2 text-tripzy"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Site Footer -->
+  <footer class="bg-navy text-white pb-7 tripzy-footer-adjust">
+    <div class="container px-5 lg:px-10">
+      <div class="row g-7 pb-10 border-bottom border-white border-opacity-10">
+        
+        <div class="col-12 lg:col-4 lg:pe-7">
+          <a class="navbar-brand d-inline-flex align-items-center mb-5 text-decoration-none" href="index.html">
+            <span class="fs-2 fw-bolder tracking-wide text-white" style="letter-spacing: 2px;">
+              TRIPZY<span class="text-tripzy">.</span>
+            </span>
+          </a>
+          <p class="text-white-50 small mb-7" style="line-height: 1.8;">
+            Handcrafted slow travel, cliffside stays, and verified local guidance. Transforming ordinary vacations into unforgettable memories.
+          </p>
+
+          <div class="d-flex align-items-center gap-2">
+            <a href="#" aria-label="LinkedIn" class="social-glass-btn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Facebook" class="social-glass-btn"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="X" class="social-glass-btn"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="Instagram" class="social-glass-btn"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <div class="col-6 md:col-3 lg:col-2">
+          <h6 class="fw-bold text-white mb-5 text-uppercase small" style="letter-spacing: 1.5px;">Destinations</h6>
+          <ul class="list-unstyled d-flex flex-column gap-2 small">
+            <li><a href="destinations.html" class="text-white-50 text-decoration-none footer-link">South Goa</a></li>
+            <li><a href="destinations.html" class="text-white-50 text-decoration-none footer-link">Havelock Island</a></li>
+            <li><a href="destinations.html" class="text-white-50 text-decoration-none footer-link">Swiss Alps</a></li>
+            <li><a href="destinations.html" class="text-white-50 text-decoration-none footer-link">Amalfi Coast</a></li>
+            <li><a href="destinations.html" class="text-white-50 text-decoration-none footer-link">Varkala Cliffs</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 md:col-3 lg:col-2">
+          <h6 class="fw-bold text-white mb-5 text-uppercase small" style="letter-spacing: 1.5px;">Company</h6>
+          <ul class="list-unstyled d-flex flex-column gap-2 small">
+            <li><a href="about.html" class="text-white-50 text-decoration-none footer-link">Our Story</a></li>
+            <li><a href="packages.html" class="text-white-50 text-decoration-none footer-link">All Packages</a></li>
+            <li><a href="blog.html" class="text-white-50 text-decoration-none footer-link">Travel Logs</a></li>
+            <li><a href="contact.html" class="text-white-50 text-decoration-none footer-link">Contact</a></li>
+            <li><a href="#" class="text-white-50 text-decoration-none footer-link">Careers</a></li>
+          </ul>
+        </div>
+
+        <div class="col-12 md:col-6 lg:col-4">
+          <h6 class="fw-bold text-white mb-5 text-uppercase small" style="letter-spacing: 1.5px;">Get In Touch</h6>
+          <div class="p-5 rounded-4 border border-white border-opacity-10">
+            <div class="d-flex align-items-center gap-5 mb-5">
+              <div class="rounded-circle bg-white bg-opacity-10 d-flex align-items-center justify-content-center text-teal flex-shrink-0" style="width: 40px; height: 40px;">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div>
+                <small class="text-white-50 d-block">Call Concierge</small>
+                <a href="tel:+911234567890" class="text-white fw-semibold text-decoration-none small">+91 12345 67890</a>
+              </div>
+            </div>
+
+            <div class="d-flex align-items-center gap-5">
+              <div class="rounded-circle bg-white bg-opacity-10 d-flex align-items-center justify-content-center text-teal flex-shrink-0" style="width: 40px; height: 40px;">
+                <i class="fa-regular fa-envelope"></i>
+              </div>
+              <div>
+                <small class="text-white-50 d-block">Official Inquiries</small>
+                <a href="mailto:info@tripzy.com" class="text-white fw-semibold text-decoration-none small">info@tripzy.com</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="d-flex flex-column md:flex-row justify-content-between align-items-center pt-7 small text-white-50 gap-5">
+        <p class="mb-0">© 2026 Tripzy Travel Co. All rights reserved.</p>
+        <div class="d-flex align-items-center gap-5">
+          <a href="#" class="text-white-50 text-decoration-none footer-link">Privacy Policy</a>
+          <span>•</span>
+          <a href="#" class="text-white-50 text-decoration-none footer-link">Terms of Service</a>
+          <span>•</span>
+          <span class="text-white-50">Crafted for curious travelers</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

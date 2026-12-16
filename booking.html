@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Your Journey — Tripzy</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- Top Announcement & Contact Bar -->
+  <div class="bg-navy py-3 border-bottom border-white border-opacity-10 small text-light">
+    <div class="container-fluid px-5 lg:px-10">
+      <div class="d-flex align-items-center justify-content-between flex-wrap gap-2">
+        <div class="d-flex align-items-center flex-wrap gap-5 md:gap-7">
+          <a href="mailto:info@tripzy.com" class="text-white-50 text-decoration-none">
+            <i class="fa-regular fa-envelope me-2 text-teal"></i> info@tripzy.com
+          </a>
+          <a href="tel:+911234567890" class="text-white-50 text-decoration-none">
+            <i class="fa-solid fa-phone me-2 text-teal"></i> +91 12345 67890
+          </a>
+          <span class="text-white-50">
+            <i class="fa-solid fa-location-dot me-2 text-teal"></i> Dwarka Sector 14, Delhi, India
+          </span>
+        </div>
+        <div class="d-flex align-items-center gap-2">
+          <a href="#" aria-label="Facebook" class="social-top-btn"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram" class="social-top-btn"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="X" class="social-top-btn"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn" class="social-top-btn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Primary Navigation & Mobile Drawer -->
+  <nav class="navbar md:navbar-expand bg-white sticky-top shadow-sm py-4">
+    <div class="container-fluid px-5 lg:px-10">
+      <a class="navbar-brand" href="index.html">
+        <img src="img/logo.png" alt="Tripzy" style="height: 60px;">
+      </a>
+
+      <button class="btn-icon bg-navy navbar-toggler border-0" type="button"
+        data-bs-toggle="drawer" data-bs-target="#navbarDrawer" aria-controls="navbarDrawer">
+        <span class="navbar-toggler-icon" aria-hidden="true"></span>
+      </button>
+
+      <dialog class="drawer drawer-end" tabindex="-1" id="navbarDrawer">
+        <div class="drawer-header">
+          <h5 class="drawer-title fw-bold">
+            <i class="fa-solid fa-paper-plane text-teal me-2"></i>TRIPZY
+          </h5>
+          <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+        </div>
+
+        <div class="drawer-body mb-2 md:mb-0 d-flex flex-column md:flex-row md:align-items-center justify-content-between w-100">
+          <ul class="nav navbar-nav mx-auto md:align-items-center md:gap-2">
+            <li class="nav-item"><a class="nav-link hover-lift fw-medium" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link hover-lift fw-medium" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link hover-lift fw-medium" href="destinations.html">Destinations</a></li>
+            <li class="nav-item"><a class="nav-link hover-lift fw-medium" href="packages.html">Packages</a></li>
+            <li class="nav-item"><a class="nav-link hover-lift fw-medium" href="blog.html">Blog</a></li>
+            <li class="nav-item"><a class="nav-link hover-lift fw-medium" href="contact.html">Contact</a></li>
+          </ul>
+
+          <div class="mt-5 md:mt-0">
+            <a href="booking.html" class="btn btn-tripzy rounded-pill text-white fw-semibold px-6 py-3 text-decoration-none">
+              Book a Trip <i class="fa-solid fa-arrow-right ms-2"></i>
+            </a>
+          </div>
+        </div>
+      </dialog>
+    </div>
+  </nav>
+
+  <!-- Page Hero Banner -->
+  <header class="page-hero py-12 text-white" style="background: linear-gradient(rgba(13, 37, 56, 0.55), rgba(13, 37, 56, 0.55)), url('img/hero1.png') center/cover no-repeat;">
+    <div class="container px-5 lg:px-10 py-10 text-center">
+      <span class="badge rounded-pill bg-teal text-white fw-semibold px-5 py-2 small mb-5">INSTANT RESERVATION</span>
+      <h1 class="display-4 fw-bold mb-5">Reserve Your Next Adventure</h1>
+      <p class="fs-5 text-white-50 lg:col-7 mx-auto mb-0">
+        Lock in your preferred travel dates with zero upfront stress. Free modification up to 14 days before departure.
+      </p>
+    </div>
+  </header>
+
+  <!-- Reservation Form & Booking Summary -->
+  <section class="py-12 bg-white">
+    <div class="container px-5 lg:px-10">
+      <div class="row g-10">
+        
+        <div class="col-12 lg:col-8">
+          <div class="p-7 md:p-12 rounded-5 border border-light-subtle shadow-sm bg-white">
+            
+            <div class="mb-7">
+              <span class="d-inline-flex align-items-center gap-2 px-3 py-1 rounded-pill small fw-semibold text-teal mb-2" style="background: rgba(0, 168, 150, 0.1);">
+                <i class="fa-solid fa-compass text-tripzy"></i> STEP 1 OF 2
+              </span>
+              <h3 class="fw-bold text-navy mb-1">Traveler & Trip Details</h3>
+              <p class="text-secondary small mb-0">Fill in the journey specs so our concierge can assemble your permits and transport.</p>
+            </div>
+
+            <form action="#" method="POST">
+              
+              <h6 class="fw-bold text-secondary text-uppercase small mb-5" style="letter-spacing: 1px;">
+                <i class="fa-solid fa-map-location-dot text-teal me-2"></i>Select Itinerary
+              </h6>
+
+              <div class="row g-5 mb-7">
+                <div class="col-12 md:col-6">
+                  <label class="small text-secondary fw-semibold mb-1">Choose Package</label>
+                  <button class="form-control bg-white text-secondary combobox-toggle" type="button"
+                          data-bs-toggle="combobox"
+                          data-bs-name="package"
+                          data-bs-placeholder="Choose Package">
+                  <span class="combobox-value">Choose Package</span>
+                  <svg class="combobox-caret" width="10" height="16" viewBox="0 0 10 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0.46967 5.46967C0.762563 5.17678 1.23744 5.17678 1.53033 5.46967L5 8.93934L8.46967 5.46967C8.76256 5.17678 9.23744 5.17678 9.53033 5.46967C9.82322 5.76256 9.82322 6.23744 9.53033 6.53033L5.53033 10.5303C5.23744 10.8232 4.76256 10.8232 4.46967 10.5303L0.46967 6.53033C0.176777 6.23744 0.176777 5.76256 0.46967 5.46967Z" fill="currentcolor"/></svg>
+                  </button>
+                  <div class="menu">
+                    <button class="menu-item disabled" type="button" data-bs-value="">Select an experience</button>
+                    <button class="menu-item" type="button" data-bs-value="south-goa">South Goa Beach Bliss (4D / 3N) — ₹14,999</button>
+                    <button class="menu-item" type="button" data-bs-value="swiss-alps">Swiss Alpine Glaciers (7D / 6N) — ₹64,500</button>
+                    <button class="menu-item" type="button" data-bs-value="havelock">Havelock Coral Islands (6D / 5N) — ₹32,499</button>
+                    <button class="menu-item" type="button" data-bs-value="amalfi">Amalfi Cliffside Discovery (6D / 5N) — ₹52,000</button>
+                    <button class="menu-item" type="button" data-bs-value="varkala">Varkala Red Cliff Escape (4D / 3N) — ₹18,200</button>
+                    <button class="menu-item" type="button" data-bs-value="udaipur">Udaipur Royal Lakes (3D / 2N) — ₹16,800</button>
+                  </div>
+                </div>
+
+                <div class="col-6 md:col-3">
+                  <label class="small text-secondary fw-semibold mb-1">Departure Date</label>
+                  <input type="text" class="form-control w-12 bg-white" id="datepicker1" data-bs-toggle="datepicker" autocomplete="off" placeholder="Choose date…">
+                </div>
+
+                <div class="col-6 md:col-3">
+                  <label class="small text-secondary fw-semibold mb-1">Travelers Count</label>
+                  <button class="form-control bg-white text-secondary combobox-toggle" type="button"
+                          data-bs-toggle="combobox"
+                          data-bs-name="travelers"
+                          data-bs-placeholder="Travelers">
+                  <span class="combobox-value">Travelers</span>
+                  <svg class="combobox-caret" width="10" height="16" viewBox="0 0 10 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0.46967 5.46967C0.762563 5.17678 1.23744 5.17678 1.53033 5.46967L5 8.93934L8.46967 5.46967C8.76256 5.17678 9.23744 5.17678 9.53033 5.46967C9.82322 5.76256 9.82322 6.23744 9.53033 6.53033L5.53033 10.5303C5.23744 10.8232 4.76256 10.8232 4.46967 10.5303L0.46967 6.53033C0.176777 6.23744 0.176777 5.76256 0.46967 5.46967Z" fill="currentcolor"/></svg>
+                  </button>
+                  <div class="menu">
+                    <button class="menu-item" type="button" data-bs-value="1">1 Person (Solo)</button>
+                    <button class="menu-item" type="button" data-bs-value="2">2 Persons</button>
+                    <button class="menu-item" type="button" data-bs-value="3">3 Persons</button>
+                    <button class="menu-item" type="button" data-bs-value="4+">4+ Persons (Group)</button>
+                  </div>
+                </div>
+              </div>
+
+              <h6 class="fw-bold text-secondary text-uppercase small mb-5" style="letter-spacing: 1px;">
+                <i class="fa-regular fa-user text-teal me-2"></i>Primary Contact Details
+              </h6>
+
+              <div class="row g-5 mb-7">
+                <div class="col-12 md:col-6">
+                  <label class="small text-secondary fw-semibold mb-1">Full Name</label>
+                  <input type="text" class="form-control rounded-pill bg-white border-1 px-5 py-2 small shadow-none" placeholder="e.g. Sameer Kapoor" required>
+                </div>
+
+                <div class="col-12 md:col-6">
+                  <label class="small text-secondary fw-semibold mb-1">Email Address</label>
+                  <input type="email" class="form-control rounded-pill bg-white border-1 px-5 py-2 small shadow-none" placeholder="sameer@example.com" required>
+                </div>
+
+                <div class="col-12 md:col-6">
+                  <label class="small text-secondary fw-semibold mb-1">WhatsApp / Phone Number</label>
+                  <input type="tel" class="form-control rounded-pill bg-white border-1 px-5 py-2 small shadow-none" placeholder="+91 98765 43210" required>
+                </div>
+
+                <div class="col-12 md:col-6">
+                  <label class="small text-secondary fw-semibold mb-1">City of Departure</label>
+                  <input type="text" class="form-control rounded-pill bg-white border-1 px-5 py-2 small shadow-none" placeholder="e.g. New Delhi, Mumbai, Bengaluru">
+                </div>
+              </div>
+
+              <h6 class="fw-bold text-secondary text-uppercase small mb-5" style="letter-spacing: 1px;">
+                <i class="fa-solid fa-sliders text-teal me-2"></i>Preferences & Special Requests
+              </h6>
+
+              <div class="mb-7">
+                <textarea class="form-control rounded-4 bg-white border-1 p-5 small shadow-none" rows="3" placeholder="Dietary restrictions, double/twin bed preferences, flight bundle requests, or custom inclusions..."></textarea>
+              </div>
+
+              <div class="p-5 rounded-4 bg-light border border-light-subtle mb-7">
+                <div class="form-check">
+                  <input class="form-check-input shadow-none" type="checkbox" id="termsCheck" required checked>
+                  <label class="form-check-label small text-secondary" for="termsCheck">
+                    I agree to Tripzy's <a href="#" class="text-teal text-decoration-none fw-semibold">Booking Terms</a> and <a href="#" class="text-teal text-decoration-none fw-semibold">Cancellation Policy</a> (100% refund up to 14 days before departure).
+                  </label>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-tripzy rounded-pill text-white fw-semibold px-5 py-3 hover-lift shadow-sm w-100 d-flex align-items-center justify-content-center gap-2">
+                <span>Confirm Reservation Request</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </form>
+
+          </div>
+        </div>
+
+        <div class="col-12 lg:col-4">
+          
+          <div class="card border border-light-subtle rounded-5 shadow-sm p-7 bg-white mb-7">
+            <h5 class="fw-bold text-navy mb-5">Booking Summary</h5>
+            
+            <div class="d-flex align-items-center gap-5 pb-5 border-bottom border-light-subtle mb-5">
+              <img src="img/southgoa.png" class="rounded-4 object-fit-cover" style="width: 72px; height: 72px;" alt="Selected Tour">
+              <div>
+                <span class="badge rounded-pill bg-teal text-white small px-2 py-1 mb-1">Standard Tier</span>
+                <h6 class="fw-bold text-tripzy mb-0 fs-6">Customized Itinerary</h6>
+                <small class="text-secondary">Flexible Date Hold</small>
+              </div>
+            </div>
+
+            <ul class="list-unstyled small mb-7">
+              <li class="d-flex justify-content-between py-2 border-bottom border-light-subtle">
+                <span class="text-secondary">Deposit Required Today</span>
+                <span class="fw-bold text-teal">₹0 (Zero Upfront)</span>
+              </li>
+              <li class="d-flex justify-content-between py-2 border-bottom border-light-subtle">
+                <span class="text-secondary">Concierge Call</span>
+                <span class="fw-bold text-teal">Included</span>
+              </li>
+              <li class="d-flex justify-content-between py-2 border-bottom border-light-subtle">
+                <span class="text-secondary">Modifications</span>
+                <span class="fw-bold text-teal">Free (Up to 14 Days)</span>
+              </li>
+              <li class="d-flex justify-content-between py-2 pt-5">
+                <span class="fw-bold text-navy">Final Balance</span>
+                <span class="fw-bold text-tripzy fs-6">Calculated on confirmation</span>
+              </li>
+            </ul>
+
+            <div class="p-5 rounded-4" style="background-color: rgba(0, 168, 150, 0.08);">
+              <small class="text-teal d-flex align-items-center gap-2 fw-semibold">
+                <i class="fa-solid fa-shield-halved fs-5"></i> Price Lock Guarantee
+              </small>
+              <p class="text-secondary small mb-0 mt-1" style="font-size: 0.8rem;">
+                Submitting this form holds your hotel tariff rate for 48 hours without payment.
+              </p>
+            </div>
+          </div>
+
+          <div class="card border border-light-subtle rounded-5 shadow-sm p-7 bg-white">
+            <h6 class="fw-bold text-navy mb-5"><i class="fa-solid fa-headset text-teal me-2"></i>Need Help Booking?</h6>
+            <p class="small text-secondary mb-5">Prefer planning over a call with our local route designers?</p>
+            <a href="tel:+911234567890" class="btn btn-navy rounded-pill w-100 py-2 small fw-semibold text-decoration-none mb-2">
+              <i class="fa-solid fa-phone me-2 text-tripzy"></i> +91 12345 67890
+            </a>
+            <a href="https://wa.me/911234567890" target="_blank" class="btn btn-light rounded-pill w-100 py-2 small fw-semibold text-secondary hover-lift text-decoration-none border border-light-subtle">
+              <i class="fa-brands fa-whatsapp me-2 text-success"></i> WhatsApp Us
+            </a>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Site Footer -->
+  <footer class="bg-navy text-white pb-7 tripzy-footer-adjust">
+    <div class="container px-5 lg:px-10">
+      <div class="row g-7 pb-10 border-bottom border-white border-opacity-10">
+        
+        <div class="col-12 lg:col-4 lg:pe-7">
+          <a class="navbar-brand d-inline-flex align-items-center mb-5 text-decoration-none" href="index.html">
+            <span class="fs-2 fw-bolder tracking-wide text-white" style="letter-spacing: 2px;">
+              TRIPZY<span class="text-tripzy">.</span>
+            </span>
+          </a>
+          <p class="text-white-50 small mb-7" style="line-height: 1.8;">
+            Handcrafted slow travel, cliffside stays, and verified local guidance. Transforming ordinary vacations into unforgettable memories.
+          </p>
+
+          <div class="d-flex align-items-center gap-2">
+            <a href="#" aria-label="LinkedIn" class="social-glass-btn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Facebook" class="social-glass-btn"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="X" class="social-glass-btn"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="Instagram" class="social-glass-btn"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <div class="col-6 md:col-3 lg:col-2">
+          <h6 class="fw-bold text-white mb-5 text-uppercase small" style="letter-spacing: 1.5px;">Destinations</h6>
+          <ul class="list-unstyled d-flex flex-column gap-2 small">
+            <li><a href="destinations.html" class="text-white-50 text-decoration-none footer-link">South Goa</a></li>
+            <li><a href="destinations.html" class="text-white-50 text-decoration-none footer-link">Havelock Island</a></li>
+            <li><a href="destinations.html" class="text-white-50 text-decoration-none footer-link">Swiss Alps</a></li>
+            <li><a href="destinations.html" class="text-white-50 text-decoration-none footer-link">Amalfi Coast</a></li>
+            <li><a href="destinations.html" class="text-white-50 text-decoration-none footer-link">Varkala Cliffs</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 md:col-3 lg:col-2">
+          <h6 class="fw-bold text-white mb-5 text-uppercase small" style="letter-spacing: 1.5px;">Company</h6>
+          <ul class="list-unstyled d-flex flex-column gap-2 small">
+            <li><a href="about.html" class="text-white-50 text-decoration-none footer-link">Our Story</a></li>
+            <li><a href="packages.html" class="text-white-50 text-decoration-none footer-link">All Packages</a></li>
+            <li><a href="blog.html" class="text-white-50 text-decoration-none footer-link">Travel Logs</a></li>
+            <li><a href="contact.html" class="text-white-50 text-decoration-none footer-link">Contact</a></li>
+            <li><a href="#" class="text-white-50 text-decoration-none footer-link">Careers</a></li>
+          </ul>
+        </div>
+
+        <div class="col-12 md:col-6 lg:col-4">
+          <h6 class="fw-bold text-white mb-5 text-uppercase small" style="letter-spacing: 1.5px;">Get In Touch</h6>
+          <div class="p-5 rounded-4 border border-white border-opacity-10">
+            <div class="d-flex align-items-center gap-5 mb-5">
+              <div class="rounded-circle bg-white bg-opacity-10 d-flex align-items-center justify-content-center text-teal flex-shrink-0" style="width: 40px; height: 40px;">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div>
+                <small class="text-white-50 d-block">Call Concierge</small>
+                <a href="tel:+911234567890" class="text-white fw-semibold text-decoration-none small">+91 12345 67890</a>
+              </div>
+            </div>
+
+            <div class="d-flex align-items-center gap-5">
+              <div class="rounded-circle bg-white bg-opacity-10 d-flex align-items-center justify-content-center text-teal flex-shrink-0" style="width: 40px; height: 40px;">
+                <i class="fa-regular fa-envelope"></i>
+              </div>
+              <div>
+                <small class="text-white-50 d-block">Official Inquiries</small>
+                <a href="mailto:info@tripzy.com" class="text-white fw-semibold text-decoration-none small">info@tripzy.com</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="d-flex flex-column md:flex-row justify-content-between align-items-center pt-7 small text-white-50 gap-5">
+        <p class="mb-0">© 2026 Tripzy Travel Co. All rights reserved.</p>
+        <div class="d-flex align-items-center gap-5">
+          <a href="#" class="text-white-50 text-decoration-none footer-link">Privacy Policy</a>
+          <span>•</span>
+          <a href="#" class="text-white-50 text-decoration-none footer-link">Terms of Service</a>
+          <span>•</span>
+          <span class="text-white-50">Crafted for curious travelers</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
